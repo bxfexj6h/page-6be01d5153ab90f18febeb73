@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--gmq58r818c.com/sitemap.xml

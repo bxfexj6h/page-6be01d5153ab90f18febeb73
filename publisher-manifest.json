@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "dd33999ca064aaf2b5ce67dc",
+  "owner": "bxfexj6h",
+  "repo": "page-6be01d5153ab90f18febeb73",
+  "title": "UCSS",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6be01d5153ab90f18febeb73",
+      "a": "UCSS",
+      "b": "2027最新官网",
+      "entity": "UCSS",
+      "brand": "UCSS",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "156b7c9ee5cef4f33034598496fd048b8a053373c2934d85a9a26362931e34b2",
+      "content": {
+        "primary_entity": "UCSS",
+        "keyword1": "UCSS",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端：Windows、macOS、iOS、Android、路由器均有对应版本，订阅链接可通用导入。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "梳理设备数量与流量需求，再选定按月或按年订阅。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更稳",
+          "AI_DESCRIPTION": "，UCSS 提供基础版、旗舰版与团队版三档订阅，分别面向轻量浏览、多设备流媒体与团队协同场景。基础版每月 100GB 流量、3 台设备在线；旗舰版每月 300GB、5 台设备，并带 IPLC 专线游戏优化；团队版每月 1000GB、20 台设备，支持企业定制路由。年付方案另有优惠，可结合设备数量与月流量需求选择。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路层级三个角度对比，快速匹配适合自己的档位。",
+          "AI_FEATURES_TITLE": "套餐怎么选",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/月、3 台设备；旗舰版 300GB/月、5 台设备；团队版 1000GB/月、20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 高带宽节点与专属客户经理。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "线路与权益",
+          "AI_FEATURE_TITLE_3": "计费周期",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端配置的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "UCSS 为跨境访问、流媒体与游戏场景提供海外加速订阅，三档套餐覆盖个人到团队的不同设备数量与月流量需求。",
+          "AI_HERO_SUBTITLE": "多档订阅，连接更顺",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版带 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "年付方案比月付更省",
+          "AI_PLANS_INTRO": "基础版适合轻度浏览，旗舰版适合多设备流媒体与游戏，团队版适合多人共享和定制路由。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "对照设备数量与每月流量，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认设备系统与同时在线数量不超过所选套餐上限。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅链接，完成节点配置。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "UCSS 海外加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，适合手机加电脑的轻度使用。旗舰版每月 300GB、支持 5 台设备，并包含流媒体解锁与专线优化，适合多设备常有视频需求的用户。",
+          "AI_FAQ_ANSWER_2": "打开所选客户端，找到订阅或配置文件导入选项，将 UCSS 提供的订阅链接粘贴进去，保存后更新节点列表即可。不同客户端菜单名称略有差异，参照对应文档操作即可。",
+          "AI_FAQ_ANSWER_3": "基础版可同时在线 3 台设备，旗舰版 5 台，团队版 20 台。如果家里多部手机、电脑、平板需要同时连接，建议直接选择旗舰版或团队版，避免频繁切换设备。",
+          "AI_FAQ_ANSWER_4": "月付适合短期试用或流量需求波动较大的情况，按年付则把基础版降至 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用更划算。可先月付体验，确认线路与速度后再转年付。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化，适合对延迟敏感的游戏场景；团队版提供 VIP 专属高带宽节点，适合多设备同时在线的小团队。如果主要用来看视频和浏览网页，基础版已经够用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版有什么区别？",
+          "AI_FAQ_QUESTION_2": "UCSS 订阅怎么导入客户端？",
+          "AI_FAQ_QUESTION_3": "一个账号能同时几台设备使用？",
+          "AI_FAQ_QUESTION_4": "月付和按年付怎么选？",
+          "AI_FAQ_QUESTION_5": "游戏加速适合选哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题速览"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--gmq58r818c.com",
+    "host": "xn--gmq58r818c.com"
+  },
+  "file_hashes": {
+    "index.html": "c64ccc22e3009e46898a3431b7d69e8455ced2832a949d56e7800828043366c5",
+    "sitemap.xml": "0ed8cf8f4061c147f60b68ac7b601a26f94c053653f7cd9bbdfae17ca3dd6e4c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "bb6d45bed29b8fa8c3ad39b8942ab80f2030c8f463ddd4ed4fb8d9399fad552d",
+    "robots.txt": "a0d41307fdef70d4bf59d8e7574415ce56c9346bad9bf4562d07bfc2efa984dd",
+    "ce6af0af8d23250e72f99f79a3200ff6.txt": "23c7a760321c3d406b8a5b69f8b1fa61c340f508be942830812279c96915e5ea"
+  },
+  "revision": "cfa4b4a24cde1cba8d9718a9883e238f5a23cad66e2ebb641c7e2724e876b76d"
+}
